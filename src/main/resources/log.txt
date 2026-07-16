@@ -1,0 +1,64 @@
+[ERROR] [03.11.2025. 15:49] Slide can be added only on a presentation or project!
+[ERROR] [04.11.2025. 00:45] Please select a valid project!
+[ERROR] [04.11.2025. 00:50] Workspace cannot be deleted!
+[ERROR] [04.11.2025. 00:50] Workspace cannot be deleted!
+[ERROR] [04.11.2025. 15:55] Workspace cannot be deleted!
+[ERROR] [04.11.2025. 15:55] Workspace cannot be deleted!
+[ERROR] [05.11.2025. 19:55] Workspace cannot be deleted!
+[ERROR] [05.11.2025. 19:56] Workspace cannot be deleted!
+[ERROR] [05.11.2025. 19:57] Workspace cannot be deleted!
+[ERROR] [05.11.2025. 19:58] Workspace cannot be deleted!
+[ERROR] [05.11.2025. 19:58] Workspace cannot be deleted!
+[ERROR] [05.11.2025. 23:33] Workspace cannot be deleted!
+[ERROR] [05.11.2025. 23:33] Presentation can be added only on a project!
+[ERROR] [05.11.2025. 23:37] Presentation can be added only on a project!
+[ERROR] [05.11.2025. 23:37] Workspace cannot be deleted!
+[ERROR] [06.11.2025. 12:16] Presentation can be added only on a project!
+[ERROR] [06.11.2025. 12:17] Project can be added only on workspace!
+[ERROR] [06.11.2025. 12:17] Presentation can be added only on a project!
+[ERROR] [06.11.2025. 12:18] Presentation can be added only on a project!
+[ERROR] [06.11.2025. 00:28] Please select a valid project or presentantion!
+[ERROR] [06.11.2025. 12:20] Presentation can be added only on a project!
+[ERROR] [06.11.2025. 12:20] Presentation can be added only on a project!
+[ERROR] [06.11.2025. 23:17] Presentation can be added only on a project!
+[ERROR] [06.11.2025. 23:18] Please select a valid project or presentantion!
+[ERROR] [06.11.2025. 23:19] Workspace cannot be deleted!
+[ERROR] [06.11.2025. 23:20] Presentation can be added only on a project!
+[ERROR] [04.12.2025. 22:05] Workspace cannot be deleted!
+[ERROR] [09.12.2025. 20:08] Please select a valid project or presentantion!
+[ERROR] [09.12.2025. 21:38] Please choose an object to delete
+[INFO] [10.12.2025. 19:23] Tekst dodat na slajd!
+[ERROR] [11.12.2025. 20:50] Please choose an object to delete
+[ERROR] [12.12.2025. 18:58] Please select a valid project or presentantion!
+[ERROR] [16.12.2025. 12:36] Error occured while loading project
+[ERROR] [16.12.2025. 12:40] Error occured while loading project
+[ERROR] [16.12.2025. 12:45] Error occured while loading project
+[ERROR] [16.12.2025. 12:48] Error occured while loading project
+[ERROR] [16.12.2025. 12:55] Error occured while loading project
+[ERROR] [16.12.2025. 13:17] Error occured while loading project
+[ERROR] [16.12.2025. 19:30] Error occured while loading project
+[ERROR] [16.12.2025. 19:34] Error occured while loading project
+[ERROR] [17.12.2025. 19:30] Not enough space on the slide!
+[ERROR] [17.12.2025. 19:30] Not enough space on the slide!
+[ERROR] [17.12.2025. 19:32] Not enough space on the slide!
+[INFO] [20.12.2025. 19:02] Slika učitana: Screenshot 2025-05-09 125645.png
+[INFO] [20.12.2025. 20:43] Slika učitana: Screenshot 2025-05-11 194741.png
+[INFO] [20.12.2025. 20:44] Slika učitana: Screenshot 2025-05-11 194748.png
+[INFO] [20.12.2025. 20:45] Slika učitana: Screenshot 2025-05-11 194741.png
+[INFO] [22.12.2025. 22:01] Strategy changed to sum area
+[INFO] [22.12.2025. 22:01] Strategy changed to pixel matrix
+[INFO] [22.12.2025. 22:01] Strategy changed to sum area
+[INFO] [22.12.2025. 22:01] Strategy changed to pixel matrix
+[INFO] [22.12.2025. 22:16] Slika učitana: Screenshot 2025-03-03 224303.png
+[ERROR] [22.12.2025. 22:16] Prvo izaberite sliku iz liste!
+[ERROR] [27.12.2025. 20:24] Presentation can be added only on a project!
+[INFO] [27.12.2025. 20:24] Slika učitana: Screenshot 2025-05-11 194741.png
+[ERROR] [27.12.2025. 20:24] Prvo izaberite sliku iz liste!
+[INFO] [27.12.2025. 20:32] Slika učitana: Screenshot 2025-05-11 194741.png
+[INFO] [27.12.2025. 20:41] Slika učitana: Screenshot 2025-05-11 205146.png
+[INFO] [27.12.2025. 20:55] Slika učitana: Screenshot 2025-05-11 194748.png
+[INFO] [27.12.2025. 20:59] Slika učitana: Screenshot 2025-05-11 194748.png
+[INFO] [27.12.2025. 21:01] Slika učitana: Screenshot 2025-05-11 205146.png
+[ERROR] [27.12.2025. 21:01] Prvo izaberite sliku iz liste!
+[INFO] [27.12.2025. 21:04] Slika učitana: Screenshot 2025-05-11 205146.png
+[INFO] [27.12.2025. 22:13] Slika učitana: Screenshot 2025-05-11 194741.png
